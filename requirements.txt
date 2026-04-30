@@ -1,0 +1,9 @@
+Flask
+langchain
+langchain-community
+python-dotenv
+sentence-transformers
+pypdf
+faiss-cpu
+langchain-huggingface
+langchain-groq
