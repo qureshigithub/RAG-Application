@@ -50,7 +50,12 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
+<<<<<<< HEAD
 venv/
+=======
+myenv/
+
+>>>>>>> aadc06695afcc8762c35d54ef864f7ee4fa409e7
 
 # Translations
 *.mo
